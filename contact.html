@@ -18,14 +18,14 @@
 <style>
 /* ===== 崧淳全站設計規範（其他分頁請沿用） ===== */
 :root{color-scheme:light dark;
---deep:light-dark(#1c2428,#111618);     /* 主色：深炭灰，大色塊 */
---deep2:light-dark(#2c363b,#1a2124);    /* 主色較亮，卡片/條帶 */
---accent:#e8590c;                       /* 強調色：工安橘，按鈕與重點 */
+--deep:light-dark(#0b3a5c,#072338);     /* 主色：深海藍，大色塊 */
+--deep2:light-dark(#0f4d75,#0b3150);    /* 主色較亮，卡片/條帶 */
+--accent:#00bcd8;                       /* 強調色：藍綠，按鈕與重點 */
 --bg:light-dark(#ffffff,#121516);       /* 底色 */
 --soft:light-dark(#f1f2f3,#1a1f21);     /* 淺色條帶 */
 --ink:light-dark(#15191b,#e8eaeb);      /* 內文 */
 --mute:light-dark(#525c60,#a5adb1);     /* 次要文字 */
---line:light-dark(#d9dddf,#2b3134);
+--line:light-dark(#d9dddf,#0e3653);
 --max:1240px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -87,7 +87,7 @@ input,select,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);ba
 textarea{min-height:128px;resize:vertical;line-height:1.6}
 input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid var(--accent);outline-offset:1px;border-color:var(--deep2)}
 .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;color:var(--mute)}
-.chk input{width:22px;height:22px;min-height:0;flex:none;margin-top:3px;accent-color:#2c363b}
+.chk input{width:22px;height:22px;min-height:0;flex:none;margin-top:3px;accent-color:#0f4d75}
 button.btn{font:inherit;font-weight:700;cursor:pointer;margin-top:20px}
 .msg{margin-top:14px;padding:12px 16px;border-radius:3px;background:var(--soft);font-size:15px;display:none}
 .msg.on{display:block}
@@ -115,7 +115,7 @@ button,input,select,textarea{font-family:inherit}
 <header>
   <div class="wrap">
     <a class="logo" href="index.html" aria-label="崧淳環保科技股份有限公司 首頁">
-      <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="2" fill="#e8590c"/><circle cx="20" cy="20" r="11" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="20" cy="20" r="4" fill="#fff"/></svg>
+      <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="2" fill="#00bcd8"/><circle cx="20" cy="20" r="11" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="20" cy="20" r="4" fill="#fff"/></svg>
       <span>崧淳環保科技股份有限公司<small>SONG CHUN ENVIRO-TECH</small></span>
     </a>
     <nav aria-label="主選單">
@@ -179,27 +179,27 @@ button,input,select,textarea{font-family:inherit}
       <svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
         <rect width="800" height="500" fill="#eceeef"/>
         <path d="M0 0H210C190 90 230 150 200 230S150 380 190 500H0Z" fill="#8fa1a8" opacity=".55"/>
-        <path d="M120 150h120v26H120zM120 250h110v26H120z" fill="#2c363b" opacity=".5"/>
+        <path d="M120 150h120v26H120zM120 250h110v26H120z" fill="#0f4d75" opacity=".5"/>
         <g fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round">
           <path d="M230 110 L800 150"/><path d="M260 420 L800 380"/><path d="M470 -10 L520 520"/><path d="M680 -10 L660 520"/>
         </g>
-        <g fill="none" stroke="#e8590c" stroke-width="10" stroke-linecap="round"><path d="M600 -10 C590 160 610 330 600 520"/></g>
+        <g fill="none" stroke="#00bcd8" stroke-width="10" stroke-linecap="round"><path d="M600 -10 C590 160 610 330 600 520"/></g>
         <g fill="#d9dddf">
           <rect x="300" y="170" width="140" height="80" rx="10"/><rect x="300" y="280" width="140" height="80" rx="10"/>
           <rect x="545" y="190" width="40" height="150" rx="8"/><rect x="700" y="190" width="80" height="80" rx="10"/>
         </g>
         <g transform="translate(500 250)">
           <ellipse cx="0" cy="46" rx="22" ry="7" fill="#000" opacity=".15"/>
-          <path d="M0 46s-30-30-30-52a30 30 0 0 1 60 0c0 22-30 52-30 52z" fill="#1c2428"/>
-          <circle cx="0" cy="-6" r="11" fill="#e8590c"/>
+          <path d="M0 46s-30-30-30-52a30 30 0 0 1 60 0c0 22-30 52-30 52z" fill="#0b3a5c"/>
+          <circle cx="0" cy="-6" r="11" fill="#00bcd8"/>
         </g>
         <g font-family="DFKai-SB, BiauKai, LXGW WenKai TC, serif" font-weight="700">
           <rect x="540" y="214" width="0" height="0"/>
-          <rect x="300" y="60" width="150" height="42" rx="21" fill="#1c2428"/><text x="375" y="88" text-anchor="middle" fill="#fff" font-size="19">崧淳環保科技</text>
-          <path d="M420 102 L488 210" stroke="#1c2428" stroke-width="2"/>
-          <text x="40" y="70" fill="#1c2428" font-size="22">臺灣海峽</text>
-          <text x="120" y="215" fill="#1c2428" font-size="18">臺中港</text>
-          <text x="612" y="470" fill="#2c363b" font-size="17">往國道 3 號</text>
+          <rect x="300" y="60" width="150" height="42" rx="21" fill="#0b3a5c"/><text x="375" y="88" text-anchor="middle" fill="#fff" font-size="19">崧淳環保科技</text>
+          <path d="M420 102 L488 210" stroke="#0b3a5c" stroke-width="2"/>
+          <text x="40" y="70" fill="#0b3a5c" font-size="22">臺灣海峽</text>
+          <text x="120" y="215" fill="#0b3a5c" font-size="18">臺中港</text>
+          <text x="612" y="470" fill="#0f4d75" font-size="17">往國道 3 號</text>
           <text x="320" y="470" fill="#525c60" font-size="16" font-weight="500">位置示意，非實際比例</text>
         </g>
       </svg>

@@ -18,14 +18,14 @@
 <style>
 /* ===== 崧淳全站設計規範（其他分頁請沿用） ===== */
 :root{color-scheme:light dark;
---deep:light-dark(#1c2428,#111618);     /* 主色：深炭灰，大色塊 */
---deep2:light-dark(#2c363b,#1a2124);    /* 主色較亮，卡片/條帶 */
---accent:#e8590c;                       /* 強調色：工安橘，按鈕與重點 */
+--deep:light-dark(#0b3a5c,#072338);     /* 主色：深海藍，大色塊 */
+--deep2:light-dark(#0f4d75,#0b3150);    /* 主色較亮，卡片/條帶 */
+--accent:#00bcd8;                       /* 強調色：藍綠，按鈕與重點 */
 --bg:light-dark(#ffffff,#121516);       /* 底色 */
 --soft:light-dark(#f1f2f3,#1a1f21);     /* 淺色條帶 */
 --ink:light-dark(#15191b,#e8eaeb);      /* 內文 */
 --mute:light-dark(#525c60,#a5adb1);     /* 次要文字 */
---line:light-dark(#d9dddf,#2b3134);
+--line:light-dark(#d9dddf,#0e3653);
 --max:1240px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -136,7 +136,7 @@ button,input,select,textarea{font-family:inherit}
 <header>
   <div class="wrap">
     <a class="logo" href="index.html" aria-label="崧淳環保科技股份有限公司 首頁">
-      <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="2" fill="#e8590c"/><circle cx="20" cy="20" r="11" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="20" cy="20" r="4" fill="#fff"/></svg>
+      <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="2" fill="#00bcd8"/><circle cx="20" cy="20" r="11" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="20" cy="20" r="4" fill="#fff"/></svg>
       <span>崧淳環保科技股份有限公司<small>SONG CHUN ENVIRO-TECH</small></span>
     </a>
     <nav aria-label="主選單">
@@ -244,10 +244,10 @@ button,input,select,textarea{font-family:inherit}
 <script>
 {
 const P={
-jet:'<rect x="6" y="40" width="88" height="22" rx="11" fill="#2f373a" stroke="#a5adb1" stroke-width="3"/><path d="M6 51h30" stroke="#8fa1a8" stroke-width="5" stroke-linecap="round"/><path d="M36 45l12 6l-12 6z" fill="#e8590c"/><path d="M50 51l26-7M50 51h28M50 51l26 7" stroke="#8fa1a8" stroke-width="3" stroke-linecap="round"/><circle cx="84" cy="54" r="4" fill="#8a7a55"/><path d="M30 14v18M22 24l8 8l8-8" stroke="#e8590c" stroke-width="4" fill="none" stroke-linecap="round"/>',
-suck:'<rect x="6" y="56" width="88" height="22" rx="11" fill="#2f373a" stroke="#a5adb1" stroke-width="3"/><path d="M50 78c10-12 30-12 44-6v6H8z" fill="#8a7a55"/><path d="M60 64V14" stroke="#eceeef" stroke-width="8" stroke-linecap="round"/><path d="M48 30l12-12l12 12" stroke="#e8590c" stroke-width="4" fill="none" stroke-linecap="round"/>',
-cam:'<rect x="6" y="36" width="88" height="34" rx="17" fill="#2f373a" stroke="#a5adb1" stroke-width="3"/><rect x="18" y="46" width="34" height="14" rx="4" fill="#e8590c"/><circle cx="56" cy="50" r="6" fill="#eceeef"/><path d="M62 50l26-10v20z" fill="#e8590c" opacity=".35"/><rect x="24" y="8" width="44" height="22" rx="3" fill="#eceeef"/><path d="M34 22l6-6l6 4l8-8" stroke="#1c2428" stroke-width="3" fill="none"/>',
-ditch:'<path d="M6 30h22v40h44V30h22" stroke="#a5adb1" stroke-width="4" fill="none"/><path d="M28 70h44V58c-14-6-30-6-44 0z" fill="#8a7a55"/><path d="M28 46h44" stroke="#8fa1a8" stroke-width="4" stroke-dasharray="6 5"/><rect x="40" y="12" width="20" height="10" rx="2" fill="#e8590c"/>'
+jet:'<rect x="6" y="40" width="88" height="22" rx="11" fill="#123f60" stroke="#a5adb1" stroke-width="3"/><path d="M6 51h30" stroke="#8fa1a8" stroke-width="5" stroke-linecap="round"/><path d="M36 45l12 6l-12 6z" fill="#00bcd8"/><path d="M50 51l26-7M50 51h28M50 51l26 7" stroke="#8fa1a8" stroke-width="3" stroke-linecap="round"/><circle cx="84" cy="54" r="4" fill="#8a7a55"/><path d="M30 14v18M22 24l8 8l8-8" stroke="#00bcd8" stroke-width="4" fill="none" stroke-linecap="round"/>',
+suck:'<rect x="6" y="56" width="88" height="22" rx="11" fill="#123f60" stroke="#a5adb1" stroke-width="3"/><path d="M50 78c10-12 30-12 44-6v6H8z" fill="#8a7a55"/><path d="M60 64V14" stroke="#eceeef" stroke-width="8" stroke-linecap="round"/><path d="M48 30l12-12l12 12" stroke="#00bcd8" stroke-width="4" fill="none" stroke-linecap="round"/>',
+cam:'<rect x="6" y="36" width="88" height="34" rx="17" fill="#123f60" stroke="#a5adb1" stroke-width="3"/><rect x="18" y="46" width="34" height="14" rx="4" fill="#00bcd8"/><circle cx="56" cy="50" r="6" fill="#eceeef"/><path d="M62 50l26-10v20z" fill="#00bcd8" opacity=".35"/><rect x="24" y="8" width="44" height="22" rx="3" fill="#eceeef"/><path d="M34 22l6-6l6 4l8-8" stroke="#0b3a5c" stroke-width="3" fill="none"/>',
+ditch:'<path d="M6 30h22v40h44V30h22" stroke="#a5adb1" stroke-width="4" fill="none"/><path d="M28 70h44V58c-14-6-30-6-44 0z" fill="#8a7a55"/><path d="M28 46h44" stroke="#8fa1a8" stroke-width="4" stroke-dasharray="6 5"/><rect x="40" y="12" width="20" height="10" rx="2" fill="#00bcd8"/>'
 };
 const svc=[
 ["s1","jet","管路疏通（通管工程）","以高壓水柱搭配專用噴頭，打散管內油垢、沉積物與異物，恢復排水管路通暢。",["廠區排水管、污水管堵塞排除","高壓沖洗管壁附著物","阻塞點定位後針對處理"],"廠區排水、污水與雨水管線"],
