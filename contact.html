@@ -14,7 +14,7 @@
 <title>聯絡我們｜崧淳環保科技</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@500;700&display=swap" rel="stylesheet">
 <style>
 /* ===== 崧淳全站設計規範（其他分頁請沿用） ===== */
 :root{color-scheme:light dark;
@@ -109,6 +109,22 @@ button.btn{font:inherit;font-weight:700;cursor:pointer;margin-top:20px}
 @media(max-width:860px){.hero .wrap,.mapband .wrap{grid-template-columns:minmax(0,1fr);padding-block:36px 44px}.prep .cols3{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.grid{grid-template-columns:minmax(0,1fr)}form{padding:22px}}
 button,input,select,textarea{font-family:inherit}
+
+/* 改版：標題用黑體、內文標楷體；全幅照片主視覺 */
+h1,h2,h3,h4,.logo,nav,.btn,.stats b,.kit b,label,.crumb{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.12;letter-spacing:.02em}
+h2{letter-spacing:.02em}
+.hero.full{position:relative;background:var(--deep) var(--img) center/cover no-repeat;color:#fff;isolation:isolate}
+.hero.full::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,35,56,.92) 0%,rgba(7,35,56,.78) 42%,rgba(7,35,56,.25) 100%)}
+.hero.full .wrap{display:block;min-height:clamp(420px,72vh,680px);display:flex;flex-direction:column;justify-content:center;padding-block:72px}
+.hero.full.sub .wrap{min-height:clamp(340px,52vh,480px)}
+.hero.full .wrap>div{max-width:640px}
+.hero.full p.lead{opacity:.95}
+@media(max-width:860px){.hero.full::before{background:linear-gradient(180deg,rgba(7,35,56,.6),rgba(7,35,56,.92))}}
+.gallery figure{position:relative;overflow:hidden;border-radius:3px}
+.gallery img{transition:transform .5s ease}
+.gallery figure:hover img{transform:scale(1.04)}
+@media(prefers-reduced-motion:reduce){.gallery img{transition:none}}
 </style>
 </head>
 <body>
@@ -145,7 +161,6 @@ button,input,select,textarea{font-family:inherit}
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
           <div><b>統一編號</b><span>60610240</span></div></li>
       </ul>
-      <p class="note">地址與統編取自經濟部商工登記。</p>
     </div>
 
     <form id="f" novalidate>
@@ -175,38 +190,10 @@ button,input,select,textarea{font-family:inherit}
 
 <section class="band mapband">
   <div class="wrap">
-    <div class="map" role="img" aria-label="公司位置示意圖：臺中港與梧棲區">
-      <svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
-        <rect width="800" height="500" fill="#eceeef"/>
-        <path d="M0 0H210C190 90 230 150 200 230S150 380 190 500H0Z" fill="#8fa1a8" opacity=".55"/>
-        <path d="M120 150h120v26H120zM120 250h110v26H120z" fill="#0f4d75" opacity=".5"/>
-        <g fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round">
-          <path d="M230 110 L800 150"/><path d="M260 420 L800 380"/><path d="M470 -10 L520 520"/><path d="M680 -10 L660 520"/>
-        </g>
-        <g fill="none" stroke="#00bcd8" stroke-width="10" stroke-linecap="round"><path d="M600 -10 C590 160 610 330 600 520"/></g>
-        <g fill="#d9dddf">
-          <rect x="300" y="170" width="140" height="80" rx="10"/><rect x="300" y="280" width="140" height="80" rx="10"/>
-          <rect x="545" y="190" width="40" height="150" rx="8"/><rect x="700" y="190" width="80" height="80" rx="10"/>
-        </g>
-        <g transform="translate(500 250)">
-          <ellipse cx="0" cy="46" rx="22" ry="7" fill="#000" opacity=".15"/>
-          <path d="M0 46s-30-30-30-52a30 30 0 0 1 60 0c0 22-30 52-30 52z" fill="#0b3a5c"/>
-          <circle cx="0" cy="-6" r="11" fill="#00bcd8"/>
-        </g>
-        <g font-family="DFKai-SB, BiauKai, LXGW WenKai TC, serif" font-weight="700">
-          <rect x="540" y="214" width="0" height="0"/>
-          <rect x="300" y="60" width="150" height="42" rx="21" fill="#0b3a5c"/><text x="375" y="88" text-anchor="middle" fill="#fff" font-size="19">崧淳環保科技</text>
-          <path d="M420 102 L488 210" stroke="#0b3a5c" stroke-width="2"/>
-          <text x="40" y="70" fill="#0b3a5c" font-size="22">臺灣海峽</text>
-          <text x="120" y="215" fill="#0b3a5c" font-size="18">臺中港</text>
-          <text x="612" y="470" fill="#0f4d75" font-size="17">往國道 3 號</text>
-          <text x="320" y="470" fill="#525c60" font-size="16" font-weight="500">位置示意，非實際比例</text>
-        </g>
-      </svg>
-    </div>
+    <div class="map"><iframe title="公司登記地址地圖" src="https://maps.google.com/maps?q=%E8%87%BA%E4%B8%AD%E5%B8%82%E6%A2%A7%E6%A3%B2%E5%8D%80%E8%87%AA%E5%BC%B7%E4%BA%8C%E8%A1%9728%E5%B7%B743%E5%BC%8425%E8%99%9F&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="border:0;width:100%;height:100%;min-height:320px;display:block"></iframe></div>
     <div>
       <h2>交通與位置</h2>
-      <p>公司登記於臺中市梧棲區，鄰近臺中港。實際辦公與機具停放地點、來訪路線，待公司確認後補充。</p>
+      <p>公司登記於臺中市梧棲區，鄰近臺中港。來訪前請先來電預約，我們會告知會面地點。</p>
       <ul class="addr">
         <li><b>登記地址</b>臺中市梧棲區草湳里自強二街28巷43弄25號</li>
       </ul>
@@ -256,7 +243,10 @@ f.addEventListener('submit',e=>{
   for(const id in checks){const el=document.getElementById(id),bad=!checks[id](el.value);el.parentElement.classList.toggle('bad',bad);if(bad)first=first||el}
   const ag=document.getElementById('agree'),bad=!ag.checked;ag.closest('.full').classList.toggle('bad',bad);if(bad)first=first||ag;
   if(first){msg.classList.remove('on');first.focus();return}
-  msg.textContent='欄位檢查完成。此頁目前為版面示意，表單尚未串接寄送，資料並未送出；正式上線前需接上 Email 或後台服務。';
+  const g=i=>document.getElementById(i).value.trim(),tp=document.getElementById('topic'),to=document.querySelector('a[href^="mailto:"]').getAttribute('href');
+  const body=['聯絡人：'+g('name'),'公司／廠商：'+g('company'),'電話：'+g('tel'),'Email：'+g('email'),'詢問項目：'+(tp.options[tp.selectedIndex]?.text||''),'施工地點：'+g('site'),'','現場狀況：',g('body')].join('\n');
+  location.href=to+'?subject='+encodeURIComponent('網站詢問｜'+g('name'))+'&body='+encodeURIComponent(body);
+  msg.textContent='已開啟您的郵件程式，確認內容後按下寄出即可。若未自動開啟，請直接來電 0975-011-182。';
   msg.classList.add('on');
 });
 f.addEventListener('input',e=>{const p=e.target.closest('.bad');if(p)p.classList.remove('bad')});

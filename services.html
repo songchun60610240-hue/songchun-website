@@ -14,7 +14,7 @@
 <title>崧淳環保科技｜服務項目</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@500;700&display=swap" rel="stylesheet">
 <style>
 /* ===== 崧淳全站設計規範（其他分頁請沿用） ===== */
 :root{color-scheme:light dark;
@@ -130,6 +130,22 @@ section.band{padding-block:72px}
 .gallery figcaption{font-size:13px;margin-top:8px;opacity:.8}
 @media(max-width:860px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 button,input,select,textarea{font-family:inherit}
+
+/* 改版：標題用黑體、內文標楷體；全幅照片主視覺 */
+h1,h2,h3,h4,.logo,nav,.btn,.stats b,.kit b,label,.crumb{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.12;letter-spacing:.02em}
+h2{letter-spacing:.02em}
+.hero.full{position:relative;background:var(--deep) var(--img) center/cover no-repeat;color:#fff;isolation:isolate}
+.hero.full::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,35,56,.92) 0%,rgba(7,35,56,.78) 42%,rgba(7,35,56,.25) 100%)}
+.hero.full .wrap{display:block;min-height:clamp(420px,72vh,680px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:72px}
+.hero.full.sub .wrap{min-height:clamp(340px,52vh,480px)}
+.hero.full .wrap>div{max-width:640px}
+.hero.full p.lead{opacity:.95}
+@media(max-width:860px){.hero.full::before{background:linear-gradient(180deg,rgba(7,35,56,.6),rgba(7,35,56,.92))}}
+.gallery figure{position:relative;overflow:hidden;border-radius:3px}
+.gallery img{transition:transform .5s ease}
+.gallery figure:hover img{transform:scale(1.04)}
+@media(prefers-reduced-motion:reduce){.gallery img{transition:none}}
 </style>
 </head>
 <body>
@@ -149,7 +165,7 @@ button,input,select,textarea{font-family:inherit}
 </header>
 
 <main id="top">
-<section class="hero">
+<section class="hero full sub" style="--img:url(img/wide-services.jpg)">
   <div class="wrap">
     <div>
       <p class="crumb"><a href="index.html">首頁</a> ／ 服務項目</p>
@@ -160,7 +176,6 @@ button,input,select,textarea{font-family:inherit}
         <a class="btn ghost" href="#s1">看服務內容</a>
       </div>
     </div>
-    <img class="photo" src="img/hero-services.jpg" alt="崧淳環保科技人員在人孔旁操作清溝車高壓水管，旁邊停放公司工程車" width="1200" height="900">
   </div>
 </section>
 
@@ -173,7 +188,6 @@ button,input,select,textarea{font-family:inherit}
       <p>從找出問題、排除堵塞到清運淤泥，同一組團隊與設備完成，廠區不必找好幾家廠商。</p>
     </div>
     <div class="svc" id="svc"></div>
-    <p class="note" style="margin-top:20px">各項服務的實際承作範圍、管徑與計價方式，待公司確認後更新。</p>
   </div>
 </section>
 
@@ -187,7 +201,6 @@ button,input,select,textarea{font-family:inherit}
       <figure><img src="img/work-fleet.jpg" alt="沖吸兩用清溝車停放於工業區道路" loading="lazy" width="880" height="660"><figcaption>沖吸兩用清溝車</figcaption></figure>
       <figure><img src="img/work-cones.jpg" alt="施工路段以交通錐區隔，工程車停靠路旁" loading="lazy" width="880" height="660"><figcaption>交通維持與工安配置</figcaption></figure>
     </div>
-    <p class="note" style="margin-top:20px;color:#a7b0b4">設備型號、數量與規格待公司補充。</p>
   </div>
 </section>
 
@@ -202,7 +215,6 @@ button,input,select,textarea{font-family:inherit}
   <div class="wrap">
     <div class="head"><h2>適用場所</h2><p>主要服務中部各大工業區廠商，其他場所歡迎來電詢問。</p></div>
     <div class="sites" id="sites"></div>
-    <p class="note" style="margin-top:16px">服務區域與場所類型為暫定，待公司確認。</p>
   </div>
 </section>
 

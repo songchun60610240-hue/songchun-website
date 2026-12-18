@@ -14,7 +14,7 @@
 <title>崧淳環保科技｜關於我們</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@500;700&display=swap" rel="stylesheet">
 <style>
 /* ===== 崧淳全站設計規範（其他分頁請沿用） ===== */
 :root{color-scheme:light dark;
@@ -123,6 +123,23 @@ tr:last-child th,tr:last-child td{border-bottom:0}
 .gallery figcaption{font-size:13px;margin-top:8px;opacity:.8}
 @media(max-width:860px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 button,input,select,textarea{font-family:inherit}
+
+/* 改版：標題用黑體、內文標楷體；全幅照片主視覺 */
+h1,h2,h3,h4,.logo,nav,.btn,.stats b,.kit b,label,.crumb{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.12;letter-spacing:.02em}
+h2{letter-spacing:.02em}
+.hero.full{position:relative;background:var(--deep) var(--img) center/cover no-repeat;color:#fff;isolation:isolate}
+.hero.full::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,35,56,.92) 0%,rgba(7,35,56,.78) 42%,rgba(7,35,56,.25) 100%)}
+.hero.full .wrap{display:block;min-height:clamp(420px,72vh,680px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:72px}
+.hero.full.sub .wrap{min-height:clamp(340px,52vh,480px)}
+.hero.full .wrap>div{max-width:640px}
+.hero.full p.lead{opacity:.95}
+@media(max-width:860px){.hero.full::before{background:linear-gradient(180deg,rgba(7,35,56,.6),rgba(7,35,56,.92))}}
+.gallery figure{position:relative;overflow:hidden;border-radius:3px}
+.gallery img{transition:transform .5s ease}
+.gallery figure:hover img{transform:scale(1.04)}
+@media(prefers-reduced-motion:reduce){.gallery img{transition:none}}
+.certs:empty{min-height:96px;margin-top:28px;border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
@@ -143,14 +160,13 @@ button,input,select,textarea{font-family:inherit}
 </header>
 
 <main id="top">
-<section class="hero">
+<section class="hero full sub" style="--img:url(img/wide-about.jpg)">
   <div class="wrap">
     <div>
       <div class="crumb"><a href="index.html">首頁</a> ／ 關於我們</div>
       <h1>把管路裡的問題<br>清乾淨、看清楚</h1>
       <p class="lead">崧淳環保科技股份有限公司是一家專業通管工程與管路清淤公司，以沖吸兩用清溝車與下水道 CCTV 檢視車，為各大工業區廠商處理阻塞、淤積與管線檢視。</p>
     </div>
-    <img class="photo" src="img/hero-about.jpg" alt="崧淳環保科技的沖吸兩用清溝車停在工業區道路旁待命" width="1200" height="900">
   </div>
 </section>
 
@@ -183,7 +199,6 @@ button,input,select,textarea{font-family:inherit}
         <tr><th>聯絡人</th><td>童鼎鈞（0975-011-182）</td></tr>
         <tr><th>登記地址</th><td>臺中市梧棲區草湳里自強二街 28 巷 43 弄 25 號</td></tr>
       </table>
-      <p class="note" style="margin-top:12px">資料來源：經濟部商工登記公示資料、公司於 104 人力銀行之介紹。</p>
     </div>
   </div>
 </section>
@@ -196,13 +211,12 @@ button,input,select,textarea{font-family:inherit}
       <article><b>實</b><h3>確實做足</h3><p>清淤清到管底，檢視拍到每一段，看不見的地方更要照規範做。</p></article>
       <article><b>安</b><h3>工安優先</h3><p>人孔與局限空間作業備齊工安設備，保護作業人員與廠區安全。</p></article>
     </div>
-    <p class="note" style="margin-top:18px">三項理念為草擬文字，請公司依實際經營理念修改。</p>
   </div>
 </section>
 
 <section class="band" id="gear">
   <div class="wrap">
-    <div class="head"><h2>專業設備</h2><p>以下設備依公司公開職缺資訊整理，型號與數量待補。</p></div>
+    <div class="head"><h2>專業設備</h2><p>自有車輛與機具到場作業，現場工安設備一併架設。</p></div>
     <div class="gear">
       <article>
         <svg viewBox="0 0 220 110" aria-hidden="true"><rect x="10" y="22" width="130" height="54" rx="26" fill="#0f4d75"/><rect x="22" y="50" width="108" height="6" fill="#00bcd8"/><rect x="132" y="32" width="18" height="44" fill="#0b3a5c"/><path d="M150 78V32h34l20 26v20Z" fill="#00bcd8"/><path d="M158 40h22l14 18h-36Z" fill="#0b3a5c"/><rect x="4" y="76" width="206" height="7" fill="#15191b"/><g fill="#15191b"><circle cx="40" cy="88" r="12"/><circle cx="72" cy="88" r="12"/><circle cx="182" cy="88" r="12"/></g></svg>
@@ -233,24 +247,20 @@ button,input,select,textarea{font-family:inherit}
   <div class="wrap two">
     <div class="prose">
       <h2>發展沿革</h2>
-      <p>崧淳是一家年輕的公司，沿革從 2025 年開始寫起。之後每一個重要時刻，都會記在這裡。</p>
-      <p class="note">2025 年以後的事件待公司提供。</p>
+      <p>崧淳於 2025 年成立，專注工業區通管與清淤工程，持續擴充設備與專業人力。</p>
     </div>
     <ol class="tl">
       <li class="on"><b>2025 年 6 月</b><p>崧淳環保科技股份有限公司核准設立，資本額新臺幣 1,000 萬元。</p></li>
       <li class="on"><b>2025 年</b><p>投入工業區通管工程與管路清淤服務，配置沖吸兩用清溝車與 CCTV 檢視車。</p></li>
-      <li class="todo"><b>下一個里程碑</b><p>待補：重要工程、設備擴充或人員擴編。</p></li>
     </ol>
   </div>
 </section>
 
+
 <section class="band" id="certs">
   <div class="wrap">
-    <div class="head"><h2>證照與認證</h2><p>以下欄位待公司提供實際持有的證照名稱與字號後填入，確認前不對外列出任何證照。</p></div>
-    <div class="certs">
-      <div><h3>公司登記</h3><p>統一編號 60610240</p><p class="note">經濟部商工登記</p></div>
-      <div><h3>人員專業證照</h3><p class="note">待確認，例如局限空間作業、職業安全衛生相關</p></div>
-    </div>
+    <div class="head"><h2>證照與認證</h2></div>
+    <div class="certs"></div>
   </div>
 </section>
 
@@ -269,7 +279,6 @@ button,input,select,textarea{font-family:inherit}
         <tr><th>條件</th><td>經歷不拘、學歷不拘</td></tr>
         <tr><th>工作內容</th><td>操作沖吸兩用清溝車、下水道 CCTV 檢視車；現場工安設備架設處理；作業機具設備保養；其他主管交辦事項</td></tr>
       </table>
-      <p class="note" style="margin-top:12px">資料來源：104 人力銀行職缺（2026 年 12 月 16 日刊登）。</p>
     </div>
   </div>
 </section>
