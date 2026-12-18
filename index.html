@@ -116,6 +116,12 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 footer a{text-decoration:none}footer a:hover{color:var(--accent)}
 footer .copy{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;padding-top:18px;font-size:13px;opacity:.75;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:760px){footer .cols{grid-template-columns:1fr}}
+.hero .photo{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:3px}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+.gallery figure{margin:0}
+.gallery img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:3px}
+.gallery figcaption{font-size:13px;margin-top:8px;opacity:.8}
+@media(max-width:860px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -146,57 +152,7 @@ footer .copy{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;padding-
         <a class="btn ghost" href="services.html">了解服務</a>
       </div>
     </div>
-    <svg viewBox="0 0 560 420" role="img" aria-label="插畫：工業區廠房旁，清溝車將水管伸入人孔進行沖洗抽吸；地下剖面中，CCTV 檢視機器人在管線內前進，前方淤泥正被清除">
-      <rect width="560" height="420" rx="3" fill="#262f34"/>
-      
-      <!-- 廠房 -->
-      <rect x="300" y="88" width="210" height="102" rx="4" fill="#eceeef"/>
-      <path d="M300 88 L340 60 V88 L380 60 V88 L420 60 V88 L460 60 V88 H510" fill="#cdd3d6"/>
-      <rect x="320" y="128" width="40" height="62" fill="#1c2428"/>
-      <g fill="#8fa1a8"><rect x="380" y="112" width="30" height="20" rx="2"/><rect x="420" y="112" width="30" height="20" rx="2"/><rect x="460" y="112" width="30" height="20" rx="2"/></g>
-      <text x="382" y="170" font-size="15" font-weight="700" fill="#1c2428" font-family="Noto Sans TC,sans-serif">工業區廠房</text>
-            <circle cx="530" cy="168" r="14" fill="#7d8a8f"/><path d="M530 180v10" stroke="#1c2428" stroke-width="4"/>
-      <!-- 地面 -->
-      <rect x="0" y="190" width="560" height="14" fill="#cdd3d6"/>
-      <!-- 地下 -->
-      <path d="M0 204 H560 V392 a28 28 0 0 1 -28 28 H28 a28 28 0 0 1 -28 -28z" fill="#1c2428"/>
-      <g fill="#232b2f"><circle cx="60" cy="380" r="6"/><circle cx="160" cy="236" r="5"/><circle cx="420" cy="240" r="7"/><circle cx="510" cy="380" r="5"/><circle cx="300" cy="392" r="4"/></g>
-      <!-- 清溝車 -->
-      <g transform="translate(28 118)">
-        <rect x="0" y="10" width="128" height="58" rx="8" fill="#e8590c"/>
-        <rect x="10" y="0" width="70" height="22" rx="11" fill="#eceeef"/>
-        <path d="M128 22 h30 l20 22 v24 h-50z" fill="#eceeef"/>
-        <rect x="136" y="28" width="24" height="16" rx="2" fill="#8fa1a8"/>
-        <circle cx="34" cy="70" r="12" fill="#15191b"/><circle cx="34" cy="70" r="5" fill="#cdd3d6"/>
-        <circle cx="150" cy="70" r="12" fill="#15191b"/><circle cx="150" cy="70" r="5" fill="#cdd3d6"/>
-        <text x="16" y="50" font-size="14" font-weight="700" fill="#1c2428" font-family="Noto Sans TC,sans-serif">沖吸清溝車</text>
-      </g>
-      <!-- 水管進人孔 -->
-      <path d="M100 118 C120 70 230 70 236 186" stroke="#15191b" stroke-width="7" fill="none" stroke-linecap="round"/>
-      <rect x="220" y="186" width="34" height="8" rx="2" fill="#15191b"/>
-      <!-- 人孔豎井 -->
-      <rect x="226" y="204" width="22" height="80" fill="#232b2f"/>
-      <path d="M237 194 V292" stroke="#15191b" stroke-width="5"/>
-      <!-- 管線 -->
-      <rect x="20" y="284" width="520" height="66" rx="33" fill="#eceeef"/>
-      <rect x="28" y="292" width="504" height="50" rx="25" fill="#8fa1a8" opacity=".35"/>
-      <!-- 淤泥 -->
-      <path d="M400 342 Q420 314 450 320 T510 316 Q526 326 528 342z" fill="#7a6a4f"/>
-      <path d="M300 342 Q320 334 340 338 T380 342z" fill="#7a6a4f" opacity=".55"/>
-      <!-- 水柱 -->
-      <path d="M244 300 Q300 300 340 316 M244 312 Q300 314 330 326" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="6 6"/>
-      <!-- CCTV 機器人 -->
-      <g transform="translate(80 302)">
-        <rect x="0" y="6" width="64" height="24" rx="6" fill="#e8590c"/>
-        <rect x="58" y="0" width="22" height="22" rx="5" fill="#15191b"/>
-        <circle cx="72" cy="11" r="6" fill="#8fa1a8"/>
-        <circle cx="14" cy="34" r="6" fill="#15191b"/><circle cx="50" cy="34" r="6" fill="#15191b"/>
-        <path d="M0 18 H-60" stroke="#15191b" stroke-width="3"/>
-        <path d="M84 4 L130 -6 V30 Z" fill="#e8590c" opacity=".35"/>
-      </g>
-      <text x="30" y="378" font-size="13" fill="#eceeef" font-family="Noto Sans TC,sans-serif">CCTV 管線檢視</text>
-      <text x="420" y="378" font-size="13" fill="#eceeef" font-family="Noto Sans TC,sans-serif">清除淤積</text>
-    </svg>
+    <img class="photo" src="img/hero-home.jpg" alt="崧淳環保科技的沖吸兩用清溝車與工程車在工業區道路施工，周圍設置交通錐" width="1200" height="900">
   </div>
 </section>
 

@@ -116,6 +116,12 @@ tr:last-child th,tr:last-child td{border-bottom:0}
 .certs div{border:2px dashed var(--line);border-radius:3px;padding:20px 22px}
 .certs h3{font-size:17px}
 .certs p{margin-top:6px}
+.hero .photo{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:3px}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+.gallery figure{margin:0}
+.gallery img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:3px}
+.gallery figcaption{font-size:13px;margin-top:8px;opacity:.8}
+@media(max-width:860px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -143,73 +149,7 @@ tr:last-child th,tr:last-child td{border-bottom:0}
       <h1>把管路裡的問題<br>清乾淨、看清楚</h1>
       <p class="lead">崧淳環保科技股份有限公司是一家專業通管工程與管路清淤公司，以沖吸兩用清溝車與下水道 CCTV 檢視車，為各大工業區廠商處理阻塞、淤積與管線檢視。</p>
     </div>
-    <svg viewBox="0 0 640 440" role="img" aria-label="插畫：工業區道路剖面，地面上的沖吸兩用清溝車把吸管經人孔放入地下排水管，管內 CCTV 檢視車照亮淤積處">
-      <defs>
-        <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#262f34"/><stop offset="1" stop-color="#1c2428"/></linearGradient>
-        <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232b2f"/><stop offset="1" stop-color="#161c1f"/></linearGradient>
-        <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e8590c" stop-opacity=".55"/><stop offset="1" stop-color="#e8590c" stop-opacity="0"/></linearGradient>
-        <clipPath id="clip"><rect width="640" height="440" rx="3"/></clipPath>
-      </defs>
-      <g clip-path="url(#clip)">
-      <rect width="640" height="440" fill="url(#sk)"/>
-      
-      <!-- 工廠 -->
-      <g fill="#2c363b"><rect x="380" y="96" width="220" height="110"/><path d="M380 96 L420 70 L420 96 L460 70 L460 96 L500 70 L500 96Z"/><rect x="530" y="40" width="18" height="60"/></g>
-      <g fill="#8fa1a8" opacity=".55"><rect x="400" y="130" width="28" height="18" rx="2"/><rect x="440" y="130" width="28" height="18" rx="2"/><rect x="480" y="130" width="28" height="18" rx="2"/><rect x="520" y="130" width="28" height="18" rx="2"/><rect x="560" y="130" width="28" height="18" rx="2"/></g>
-      <rect x="470" y="166" width="40" height="40" fill="#161c1f"/>
-      <text x="490" y="122" text-anchor="middle" font-size="13" fill="#eceeef" font-family="Noto Sans TC,sans-serif">工業區廠房</text>
-      <!-- 路面 -->
-      <rect y="204" width="640" height="20" fill="#15191b"/>
-      <g fill="#e8590c"><rect x="400" y="212" width="40" height="4"/><rect x="480" y="212" width="40" height="4"/><rect x="560" y="212" width="40" height="4"/></g>
-      <!-- 地下 -->
-      <rect y="224" width="640" height="216" fill="url(#soil)"/>
-      <g fill="#262f34"><circle cx="50" cy="262" r="6"/><circle cx="600" cy="258" r="8"/><circle cx="520" cy="290" r="4"/><circle cx="120" cy="430" r="6"/><circle cx="440" cy="428" r="5"/></g>
-      <!-- 人孔 -->
-      <rect x="276" y="222" width="44" height="96" fill="#eceeef" opacity=".25"/>
-      <rect x="284" y="222" width="28" height="96" fill="#111517"/>
-      <g stroke="#8fa1a8" stroke-width="3" opacity=".6"><path d="M288 240h20M288 258h20M288 276h20M288 294h20"/></g>
-      <!-- 管 -->
-      <rect y="306" width="640" height="96" fill="#cdd3d6"/>
-      <rect y="314" width="640" height="80" fill="#111517"/>
-      <g stroke="#9aa5aa" stroke-width="2"><path d="M130 306v96M440 306v96M590 306v96"/></g>
-      <path d="M0 394 V386 C120 384 220 382 310 378 C420 372 520 360 640 350 V394Z" fill="#7a6a4a"/>
-      <path d="M0 386 C120 384 220 382 310 378 C420 372 520 360 640 350" fill="none" stroke="#a08b5e" stroke-width="3"/>
-      <rect x="0" y="374" width="320" height="12" fill="#8fa1a8" opacity=".45"/>
-      <path d="M452 352 L640 314 L640 394 L452 366Z" fill="url(#beam)"/>
-      <!-- CCTV 車 -->
-      <ellipse cx="412" cy="388" rx="54" ry="4" fill="#000" opacity=".4"/>
-      <rect x="366" y="346" width="80" height="28" rx="6" fill="#e8590c"/>
-      <rect x="366" y="366" width="80" height="8" fill="#b8460a"/>
-      <rect x="434" y="338" width="26" height="24" rx="5" fill="#eceeef"/>
-      <circle cx="455" cy="350" r="7" fill="#1c2428"/><circle cx="455" cy="350" r="3" fill="#8fa1a8"/>
-      <g fill="#15191b"><circle cx="380" cy="378" r="9"/><circle cx="404" cy="378" r="9"/><circle cx="428" cy="378" r="9"/></g>
-      <g fill="#9aa5aa"><circle cx="380" cy="378" r="3.5"/><circle cx="404" cy="378" r="3.5"/><circle cx="428" cy="378" r="3.5"/></g>
-      <path d="M366 356 C340 352 320 340 306 324" fill="none" stroke="#e8590c" stroke-width="2.5"/>
-      <!-- 吸管 -->
-      <path d="M226 176 C262 176 296 192 298 222 L298 326 C298 344 282 352 268 368" fill="none" stroke="#111517" stroke-width="12" stroke-linecap="round"/>
-      <path d="M226 176 C262 176 296 192 298 222 L298 326 C298 344 282 352 268 368" fill="none" stroke="#eceeef" stroke-width="5" stroke-linecap="round" opacity=".55"/>
-      <!-- 清溝車 -->
-      <ellipse cx="150" cy="206" rx="130" ry="4" fill="#000" opacity=".4"/>
-      <rect x="30" y="124" width="160" height="62" rx="30" fill="#eceeef"/>
-      <rect x="30" y="124" width="160" height="14" rx="7" fill="#fff"/>
-      <rect x="44" y="156" width="134" height="7" fill="#e8590c"/>
-      <rect x="180" y="136" width="22" height="50" fill="#cdd3d6"/>
-      <path d="M202 188 V136 h40 l22 28 v24Z" fill="#e8590c"/>
-      <path d="M212 144 h26 l16 20 h-42Z" fill="#1c2428"/>
-      <rect x="22" y="186" width="246" height="8" fill="#15191b"/>
-      <g fill="#15191b"><circle cx="66" cy="196" r="13"/><circle cx="100" cy="196" r="13"/><circle cx="234" cy="196" r="13"/></g>
-      <g fill="#9aa5aa"><circle cx="66" cy="196" r="5"/><circle cx="100" cy="196" r="5"/><circle cx="234" cy="196" r="5"/></g>
-      <text x="108" y="150" text-anchor="middle" fill="#1c2428" font-size="15" font-weight="700" font-family="Noto Sans TC,sans-serif">崧淳環保</text>
-      <!-- 標註 -->
-      <g font-family="Noto Sans TC,sans-serif" font-size="14" font-weight="700">
-        <rect x="16" y="244" width="132" height="28" rx="14" fill="#e8590c"/><text x="82" y="263" text-anchor="middle" fill="#15191b">沖吸兩用清溝車</text>
-        <path d="M148 258 C210 276 250 330 266 364" stroke="#e8590c" stroke-width="2" fill="none"/>
-        <rect x="474" y="238" width="148" height="28" rx="14" fill="#e8590c"/><text x="548" y="257" text-anchor="middle" fill="#15191b">CCTV 管內檢視</text>
-        <path d="M520 266 L462 336" stroke="#e8590c" stroke-width="2"/>
-        <text x="584" y="386" text-anchor="middle" fill="#efe0bc" font-size="13" font-weight="500">淤積</text>
-      </g>
-      </g>
-    </svg>
+    <img class="photo" src="img/hero-about.jpg" alt="崧淳環保科技的沖吸兩用清溝車停在工業區道路旁待命" width="1200" height="900">
   </div>
 </section>
 
@@ -279,6 +219,12 @@ tr:last-child th,tr:last-child td{border-bottom:0}
         <p>交通維持、個人防護與局限空間作業所需器材，施工期間全程配置。</p>
       </article>
     </div>
+    <div class="gallery">
+      <figure><img src="img/work-flush.jpg" alt="技術人員操作清溝車後方的高壓水管捲盤" loading="lazy" width="880" height="660"><figcaption>高壓沖洗作業</figcaption></figure>
+      <figure><img src="img/work-site.jpg" alt="清溝車在人孔旁作業，周圍以交通錐圍出施工區" loading="lazy" width="880" height="660"><figcaption>人孔清淤現場</figcaption></figure>
+      <figure><img src="img/work-fleet.jpg" alt="沖吸兩用清溝車停放於工業區道路" loading="lazy" width="880" height="660"><figcaption>沖吸兩用清溝車</figcaption></figure>
+      <figure><img src="img/work-cones.jpg" alt="施工路段以交通錐區隔，工程車停靠路旁" loading="lazy" width="880" height="660"><figcaption>交通維持與工安配置</figcaption></figure>
+    </div>
   </div>
 </section>
 
@@ -319,7 +265,7 @@ tr:last-child th,tr:last-child td{border-bottom:0}
     <div class="card" style="background:var(--bg)">
       <h3>現場技術人員</h3>
       <table style="margin-top:10px">
-        <tr><th>工作地點</th><td>彰化縣鹿港鎮</td></tr>
+        <tr><th>工作地點</th><td>彰化</td></tr>
         <tr><th>月薪</th><td>34,000～45,000 元（依個別能力或經歷）</td></tr>
         <tr><th>條件</th><td>經歷不拘、學歷不拘</td></tr>
         <tr><th>工作內容</th><td>操作沖吸兩用清溝車、下水道 CCTV 檢視車；現場工安設備架設處理；作業機具設備保養；其他主管交辦事項</td></tr>
