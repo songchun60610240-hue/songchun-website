@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://songchun60610240-hue.github.io/songchun-website/sitemap.xml

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="崧淳環保科技股份有限公司，專業通管工程與管路清淤，提供沖吸兩用清溝車、下水道 CCTV 管線檢視與排水溝清理服務，服務中部各大工業區廠商。電話 0975-011-182。">
+<link rel="canonical" href="https://songchun60610240-hue.github.io/songchun-website/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:site_name" content="崧淳環保科技股份有限公司">
+<meta property="og:title" content="崧淳環保科技｜首頁">
+<meta property="og:description" content="崧淳環保科技股份有限公司，專業通管工程與管路清淤，提供沖吸兩用清溝車、下水道 CCTV 管線檢視與排水溝清理服務，服務中部各大工業區廠商。電話 0975-011-182。">
+<meta property="og:url" content="https://songchun60610240-hue.github.io/songchun-website/">
+<title>崧淳環保科技｜首頁</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ===== 崧淳全站設計規範（其他分頁請沿用） ===== */
+:root{color-scheme:light dark;
+--deep:light-dark(#1c2428,#111618);     /* 主色：深炭灰，大色塊 */
+--deep2:light-dark(#2c363b,#1a2124);    /* 主色較亮，卡片/條帶 */
+--accent:#e8590c;                       /* 強調色：工安橘，按鈕與重點 */
+--bg:light-dark(#ffffff,#121516);       /* 底色 */
+--soft:light-dark(#f1f2f3,#1a1f21);     /* 淺色條帶 */
+--ink:light-dark(#15191b,#e8eaeb);      /* 內文 */
+--mute:light-dark(#525c60,#a5adb1);     /* 次要文字 */
+--line:light-dark(#d9dddf,#2b3134);
+--max:1240px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+a{color:inherit}
+h1,h2,h3{line-height:1.2;margin:0;font-weight:700;letter-spacing:0}
+h1{font-size:clamp(34px,5.4vw,54px)}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:2px;font-weight:700;text-decoration:none;border:2px solid transparent}
+.btn.pri{background:var(--accent);color:#15191b}
+.btn.pri:hover{filter:brightness(1.06)}
+.btn.ghost{border-color:currentColor}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.note{font-size:13px;color:var(--mute)}
+
+/* 導覽列 */
+header{position:sticky;top:0;z-index:10;background:var(--deep);color:#fff}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:68px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:20px;margin-inline-end:auto}
+.logo small{display:block;font-size:12px;font-weight:500;opacity:.75;letter-spacing:.05em}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;padding:10px 14px;border-radius:3px;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{background:rgba(255,255,255,.1)}
+nav a[aria-current]{color:var(--accent)}
+@media(max-width:640px){header .wrap{padding-block:8px;gap:6px}nav{width:100%;justify-content:space-between}nav a{padding:8px 6px;font-size:15px}}
+
+/* 主視覺 */
+.hero{background:var(--deep);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;padding-block:56px 64px}
+.hero p.lead{font-size:18px;opacity:.88;margin:20px 0 30px;max-width:30em}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+.hero svg{width:100%;height:auto;display:block}
+.hero h1 span{display:block}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-block:36px 44px}}
+
+/* 數字條 */
+.stats{background:var(--deep2);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-block:28px}
+.stats b{display:block;font-size:clamp(18px,2vw,22px);color:var(--accent);line-height:1.3}
+.stats span{font-size:14px;opacity:.85}
+@media(max-width:640px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+section.band{padding-block:72px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
+.head p{color:var(--mute);max-width:34em}
+
+/* 服務 */
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.svc article{background:var(--soft);border-radius:3px;padding:26px 22px;display:flex;flex-direction:column;gap:12px}
+.svc svg{width:56px;height:56px}
+.svc p{color:var(--mute);font-size:15.5px}
+@media(max-width:980px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.svc{grid-template-columns:1fr}}
+
+/* 流程 */
+.flow{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{position:relative;padding:22px 18px 0 0;border-top:4px solid var(--deep2)}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;top:-18px;left:0;width:32px;height:32px;border-radius:2px;background:var(--accent);color:#15191b;font-weight:700;display:grid;place-items:center}
+.steps h3{margin:8px 0 6px}
+.steps p{color:var(--mute);font-size:15px}
+@media(max-width:860px){.steps{grid-template-columns:1fr;gap:28px}.steps li{border-top:0;border-left:4px solid var(--deep2);padding:0 0 0 26px}.steps li::before{left:-18px;top:0}}
+
+/* 關於 */
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.about ul{margin:20px 0 0;padding:0;list-style:none;display:grid;gap:12px}
+.about li{padding-left:28px;position:relative}
+.about li::before{content:"";position:absolute;left:0;top:.55em;width:14px;height:14px;border-radius:4px;background:var(--accent);box-shadow:inset 0 0 0 3px var(--deep2)}
+.about .panel{background:var(--deep);color:#fff;border-radius:3px;padding:36px}
+.about .panel b{font-size:22px;display:block;margin-bottom:10px}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr}}
+
+/* CTA */
+.cta{background:var(--deep2);color:#fff}
+.cta .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding-block:48px}
+.cta .btn{background:var(--accent);color:#15191b}
+
+/* 頁尾 */
+footer{background:var(--deep);color:#dde2e4;padding-block:52px 28px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;margin:0 0 12px;font-size:16px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{text-decoration:none}footer a:hover{color:var(--accent)}
+footer .copy{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;padding-top:18px;font-size:13px;opacity:.75;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){footer .cols{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="崧淳環保科技 首頁">
+      <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="2" fill="#e8590c"/><circle cx="20" cy="20" r="11" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="20" cy="20" r="4" fill="#fff"/></svg>
+      <span>崧淳環保科技<small>SONG CHUN ENVIRO-TECH</small></span>
+    </a>
+    <nav aria-label="主選單">
+      <a href="index.html" aria-current="page">首頁</a>
+      <a href="about.html">關於我們</a>
+      <a href="services.html">服務項目</a>
+      <a href="contact.html">聯絡我們</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1><span>管路暢通</span><span>工廠才能安心運轉</span></h1>
+      <p class="lead">崧淳環保科技專營通管工程與管路清淤，服務各大工業區廠商。以沖吸兩用清溝車清除管溝淤積，再用下水道 CCTV 檢視車確認管線內部狀況，問題看得見、處理有紀錄。</p>
+      <div class="acts">
+        <a class="btn pri" href="contact.html">預約現場勘查</a>
+        <a class="btn ghost" href="services.html">了解服務</a>
+      </div>
+    </div>
+    <svg viewBox="0 0 560 420" role="img" aria-label="插畫：工業區廠房旁，清溝車將水管伸入人孔進行沖洗抽吸；地下剖面中，CCTV 檢視機器人在管線內前進，前方淤泥正被清除">
+      <rect width="560" height="420" rx="3" fill="#262f34"/>
+      
+      <!-- 廠房 -->
+      <rect x="300" y="88" width="210" height="102" rx="4" fill="#eceeef"/>
+      <path d="M300 88 L340 60 V88 L380 60 V88 L420 60 V88 L460 60 V88 H510" fill="#cdd3d6"/>
+      <rect x="320" y="128" width="40" height="62" fill="#1c2428"/>
+      <g fill="#8fa1a8"><rect x="380" y="112" width="30" height="20" rx="2"/><rect x="420" y="112" width="30" height="20" rx="2"/><rect x="460" y="112" width="30" height="20" rx="2"/></g>
+      <text x="382" y="170" font-size="15" font-weight="700" fill="#1c2428" font-family="Noto Sans TC,sans-serif">工業區廠房</text>
+            <circle cx="530" cy="168" r="14" fill="#7d8a8f"/><path d="M530 180v10" stroke="#1c2428" stroke-width="4"/>
+      <!-- 地面 -->
+      <rect x="0" y="190" width="560" height="14" fill="#cdd3d6"/>
+      <!-- 地下 -->
+      <path d="M0 204 H560 V392 a28 28 0 0 1 -28 28 H28 a28 28 0 0 1 -28 -28z" fill="#1c2428"/>
+      <g fill="#232b2f"><circle cx="60" cy="380" r="6"/><circle cx="160" cy="236" r="5"/><circle cx="420" cy="240" r="7"/><circle cx="510" cy="380" r="5"/><circle cx="300" cy="392" r="4"/></g>
+      <!-- 清溝車 -->
+      <g transform="translate(28 118)">
+        <rect x="0" y="10" width="128" height="58" rx="8" fill="#e8590c"/>
+        <rect x="10" y="0" width="70" height="22" rx="11" fill="#eceeef"/>
+        <path d="M128 22 h30 l20 22 v24 h-50z" fill="#eceeef"/>
+        <rect x="136" y="28" width="24" height="16" rx="2" fill="#8fa1a8"/>
+        <circle cx="34" cy="70" r="12" fill="#15191b"/><circle cx="34" cy="70" r="5" fill="#cdd3d6"/>
+        <circle cx="150" cy="70" r="12" fill="#15191b"/><circle cx="150" cy="70" r="5" fill="#cdd3d6"/>
+        <text x="16" y="50" font-size="14" font-weight="700" fill="#1c2428" font-family="Noto Sans TC,sans-serif">沖吸清溝車</text>
+      </g>
+      <!-- 水管進人孔 -->
+      <path d="M100 118 C120 70 230 70 236 186" stroke="#15191b" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <rect x="220" y="186" width="34" height="8" rx="2" fill="#15191b"/>
+      <!-- 人孔豎井 -->
+      <rect x="226" y="204" width="22" height="80" fill="#232b2f"/>
+      <path d="M237 194 V292" stroke="#15191b" stroke-width="5"/>
+      <!-- 管線 -->
+      <rect x="20" y="284" width="520" height="66" rx="33" fill="#eceeef"/>
+      <rect x="28" y="292" width="504" height="50" rx="25" fill="#8fa1a8" opacity=".35"/>
+      <!-- 淤泥 -->
+      <path d="M400 342 Q420 314 450 320 T510 316 Q526 326 528 342z" fill="#7a6a4f"/>
+      <path d="M300 342 Q320 334 340 338 T380 342z" fill="#7a6a4f" opacity=".55"/>
+      <!-- 水柱 -->
+      <path d="M244 300 Q300 300 340 316 M244 312 Q300 314 330 326" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="6 6"/>
+      <!-- CCTV 機器人 -->
+      <g transform="translate(80 302)">
+        <rect x="0" y="6" width="64" height="24" rx="6" fill="#e8590c"/>
+        <rect x="58" y="0" width="22" height="22" rx="5" fill="#15191b"/>
+        <circle cx="72" cy="11" r="6" fill="#8fa1a8"/>
+        <circle cx="14" cy="34" r="6" fill="#15191b"/><circle cx="50" cy="34" r="6" fill="#15191b"/>
+        <path d="M0 18 H-60" stroke="#15191b" stroke-width="3"/>
+        <path d="M84 4 L130 -6 V30 Z" fill="#e8590c" opacity=".35"/>
+      </g>
+      <text x="30" y="378" font-size="13" fill="#eceeef" font-family="Noto Sans TC,sans-serif">CCTV 管線檢視</text>
+      <text x="420" y="378" font-size="13" fill="#eceeef" font-family="Noto Sans TC,sans-serif">清除淤積</text>
+    </svg>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="wrap" id="stats"></div>
+</div>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="head">
+      <h2>服務項目</h2>
+      <p>從疏通、清淤到影像檢視，一次處理廠區排水與管路問題。</p>
+    </div>
+    <div class="svc" id="svc"></div>
+  </div>
+</section>
+
+<section class="band flow">
+  <div class="wrap">
+    <div class="head"><h2>合作流程</h2><p>先看清楚再動工，完工後附上檢視紀錄。</p></div>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</section>
+
+<section class="band about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>關於崧淳</h2>
+      <p style="margin-top:18px;color:var(--mute)">崧淳環保科技成立於 2025 年 6 月 20 日，辦公處坐落於彰化鹿港。我們專注於提供高效率、高標準的專業通管工程與管路清淤服務，主要深耕各大工業區廠商，致力於為企業客戶解決管線阻塞、淤積及排水不順等問題，確保工廠產線與廠區環境運作順暢。</p>
+      <ul>
+        <li>自有沖吸兩用清溝車，疏通與抽吸一次完成</li>
+        <li>下水道 CCTV 檢視車，施工前後都有影像紀錄</li>
+        <li>現場人員配備工安設備，依規範作業</li>
+      </ul>
+      <p style="margin-top:18px"><a class="btn ghost" href="about.html">更多關於崧淳</a></p>
+    </div>
+    <div class="panel">
+      <b>我們的承諾</b>
+      <p>每次施工都說清楚做了什麼、留下影像紀錄，讓廠區管路的狀況一目了然。</p>
+      <p style="margin-top:22px"><a class="btn pri" href="contact.html">與我們合作</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>排水溝堵塞、管路積水？</h2>
+    <a class="btn" href="contact.html">聯絡我們安排勘查</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>崧淳環保科技股份有限公司</h4>
+        <p>聯絡人：童先生<br>電話：<a href="tel:0975011182">0975-011-182</a><br>電子郵件：<a href="mailto:songchun60610240@gmail.com">songchun60610240@gmail.com</a><br>登記地址：臺中市梧棲區草湳里自強二街 28 巷 43 弄 25 號<br>辦公處：彰化鹿港<br>統一編號：60610240</p>
+        
+      </div>
+      <div>
+        <h4>網站導覽</h4>
+        <ul><li><a href="index.html">首頁</a></li><li><a href="about.html">關於我們</a></li><li><a href="services.html">服務項目</a></li><li><a href="contact.html">聯絡我們</a></li></ul>
+      </div>
+      <div>
+        <h4>服務時間</h4>
+        <p>週一至週五 08:00–17:00</p>
+      </div>
+    </div>
+    <div class="copy"><span>© 2026 崧淳環保科技股份有限公司 版權所有</span><span>Song Chun Enviro-Tech Co., Ltd.</span></div>
+  </div>
+</footer>
+
+<script>
+{
+const stats=[["沖吸兩用清溝車","高壓沖洗與真空抽吸一車完成"],["下水道 CCTV 檢視車","管線內部影像紀錄"],["工業區廠商","深耕中彰地區工業區"],["現場工安設備","依規範配置，安全施工"]];
+document.getElementById('stats').innerHTML=stats.map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+
+const ic={
+truck:'<rect x="4" y="18" width="30" height="20" rx="3" fill="#2c363b"/><path d="M34 24h10l7 8v6H34z" fill="#e8590c"/><circle cx="14" cy="42" r="5" fill="#15191b"/><circle cx="42" cy="42" r="5" fill="#15191b"/>',
+loop:'<rect x="4" y="22" width="48" height="14" rx="7" fill="#2c363b"/><path d="M10 29h30" stroke="#e8590c" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 5"/><path d="M40 22l10 7l-10 7z" fill="#e8590c"/>',
+lab:'<rect x="6" y="18" width="32" height="22" rx="4" fill="#2c363b"/><path d="M38 24l12-6v20l-12-6z" fill="#2c363b"/><circle cx="22" cy="29" r="7" fill="#e8590c"/><circle cx="22" cy="29" r="3" fill="#2c363b"/>',
+doc:'<rect x="8" y="10" width="40" height="38" rx="5" fill="#2c363b"/><path d="M8 20h40" stroke="#e8590c" stroke-width="4"/><path d="M18 6v8M38 6v8" stroke="#2c363b" stroke-width="4" stroke-linecap="round"/><path d="M18 33l6 6l12-12" stroke="#e8590c" stroke-width="4" fill="none" stroke-linecap="round"/>'
+};
+const svc=[
+["truck","管溝清淤","以沖吸兩用清溝車清除排水溝、集水井與管溝內的污泥淤積。"],
+["loop","通管工程","高壓水刀疏通阻塞管路，排除油脂、沉積物與異物。"],
+["lab","CCTV 管線檢視","以下水道 CCTV 檢視車拍攝管內影像，找出破損、錯位與堵塞點。"],
+["doc","定期維護保養","依廠區需求安排定期清淤，降低淹水與停工風險。"]
+];
+document.getElementById('svc').innerHTML=svc.map(([i,t,d])=>`<article><svg viewBox="0 0 56 56" aria-hidden="true">${ic[i]}</svg><h3>${t}</h3><p>${d}</p></article>`).join('');
+
+const steps=[["需求諮詢","說明阻塞、積水或異味狀況。"],["現場勘查","到廠確認管溝位置，必要時以 CCTV 檢視。"],["方案報價","提出施工方式、時程與費用。"],["清淤疏通","清溝車進場沖洗、抽吸並清運污泥。"],["完工檢視","CCTV 複檢管線，提供影像紀錄。"]];
+document.getElementById('steps').innerHTML=steps.map(([t,d])=>`<li><h3>${t}</h3><p>${d}</p></li>`).join('');
+}
+</script>
+</body>
+</html>
