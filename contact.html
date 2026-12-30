@@ -2,6 +2,9 @@
 <html lang="zh-Hant-TW">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://maps.google.com https://www.google.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="js/guard.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="聯絡崧淳環保科技：電話 0975-011-182，登記地址臺中市梧棲區。歡迎詢問通管、清淤與 CCTV 管線檢視。">
 <link rel="canonical" href="https://songchun60610240-hue.github.io/songchun-website/contact.html">
@@ -167,10 +170,10 @@ h2{letter-spacing:.02em}
       <h2>線上詢問</h2>
       <p class="sub">留下聯絡方式與現場狀況，帶 <span class="req">*</span> 為必填。</p>
       <div class="grid">
-        <div><label for="name">聯絡人 <i>*</i></label><input id="name" name="name" autocomplete="name"><div class="err">請填寫聯絡人姓名</div></div>
-        <div><label for="company">公司／廠商名稱</label><input id="company" name="company" autocomplete="organization"></div>
-        <div><label for="tel">聯絡電話 <i>*</i></label><input id="tel" name="tel" type="tel" autocomplete="tel"><div class="err">請填寫聯絡電話</div></div>
-        <div><label for="email">電子郵件</label><input id="email" name="email" type="email" autocomplete="email"><div class="err">Email 格式不正確</div></div>
+        <div><label for="name">聯絡人 <i>*</i></label><input id="name" maxlength="50" name="name" autocomplete="name"><div class="err">請填寫聯絡人姓名</div></div>
+        <div><label for="company">公司／廠商名稱</label><input id="company" maxlength="100" name="company" autocomplete="organization"></div>
+        <div><label for="tel">聯絡電話 <i>*</i></label><input id="tel" maxlength="30" name="tel" type="tel" autocomplete="tel"><div class="err">請填寫聯絡電話</div></div>
+        <div><label for="email">電子郵件</label><input id="email" maxlength="254" name="email" type="email" autocomplete="email"><div class="err">Email 格式不正確</div></div>
         <div><label for="topic">詢問項目</label>
           <select id="topic" name="topic">
             <option>通管工程</option>
@@ -178,8 +181,8 @@ h2{letter-spacing:.02em}
             <option>下水道 CCTV 檢視</option>
             <option>其他</option>
           </select></div>
-        <div><label for="site">施工地點</label><input id="site" name="site" placeholder="例如：彰濱工業區"></div>
-        <div class="full"><label for="body">現場狀況說明 <i>*</i></label><textarea id="body" name="body" placeholder="例如：管徑、長度、阻塞或淤積情形、希望施工日期"></textarea><div class="err">請簡述現場狀況</div></div>
+        <div><label for="site">施工地點</label><input id="site" maxlength="100" name="site" placeholder="例如：彰濱工業區"></div>
+        <div class="full"><label for="body">現場狀況說明 <i>*</i></label><textarea id="body" maxlength="1000" name="body" placeholder="例如：管徑、長度、阻塞或淤積情形、希望施工日期"></textarea><div class="err">請簡述現場狀況</div></div>
         <div class="full"><label class="chk" for="agree"><input id="agree" type="checkbox" name="agree">我同意崧淳環保科技蒐集上述資料，僅用於回覆本次詢問。</label><div class="err">請勾選同意後再送出</div></div>
       </div>
       <button class="btn pri" type="submit">送出詢問</button>
@@ -197,7 +200,7 @@ h2{letter-spacing:.02em}
       <ul class="addr">
         <li><b>登記地址</b>臺中市梧棲區草湳里自強二街28巷43弄25號</li>
       </ul>
-      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E4%B8%AD%E5%B8%82%E6%A2%A7%E6%A3%B2%E5%8D%80%E8%87%AA%E5%BC%B7%E4%BA%8C%E8%A1%9728%E5%B7%B743%E5%BC%8425%E8%99%9F" target="_blank" rel="noopener">在 Google 地圖開啟</a>
+      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E4%B8%AD%E5%B8%82%E6%A2%A7%E6%A3%B2%E5%8D%80%E8%87%AA%E5%BC%B7%E4%BA%8C%E8%A1%9728%E5%B7%B743%E5%BC%8425%E8%99%9F" target="_blank" rel="noopener noreferrer">在 Google 地圖開啟</a>
     </div>
   </div>
 </section>
@@ -234,23 +237,6 @@ h2{letter-spacing:.02em}
   </div>
 </footer>
 
-<script>
-{
-const f=document.getElementById('f'),msg=document.getElementById('msg');
-const checks={name:v=>v.trim(),tel:v=>v.trim(),body:v=>v.trim(),email:v=>!v||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)};
-f.addEventListener('submit',e=>{
-  e.preventDefault();let first=null;
-  for(const id in checks){const el=document.getElementById(id),bad=!checks[id](el.value);el.parentElement.classList.toggle('bad',bad);if(bad)first=first||el}
-  const ag=document.getElementById('agree'),bad=!ag.checked;ag.closest('.full').classList.toggle('bad',bad);if(bad)first=first||ag;
-  if(first){msg.classList.remove('on');first.focus();return}
-  const g=i=>document.getElementById(i).value.trim(),tp=document.getElementById('topic'),to=document.querySelector('a[href^="mailto:"]').getAttribute('href');
-  const body=['聯絡人：'+g('name'),'公司／廠商：'+g('company'),'電話：'+g('tel'),'Email：'+g('email'),'詢問項目：'+(tp.options[tp.selectedIndex]?.text||''),'施工地點：'+g('site'),'','現場狀況：',g('body')].join('\n');
-  location.href=to+'?subject='+encodeURIComponent('網站詢問｜'+g('name'))+'&body='+encodeURIComponent(body);
-  msg.textContent='已開啟您的郵件程式，確認內容後按下寄出即可。若未自動開啟，請直接來電 0975-011-182。';
-  msg.classList.add('on');
-});
-f.addEventListener('input',e=>{const p=e.target.closest('.bad');if(p)p.classList.remove('bad')});
-}
-</script>
+<script src="js/contact.js"></script>
 </body>
 </html>
